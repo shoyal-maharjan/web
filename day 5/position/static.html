@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            height: 300px;
+            width: 300px;
+            background-color: yellow;
+            position: relative;
+        }
+        .parent .child{
+            background-color: red;
+            color: white;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+        .parent:hover .child{
+            position: static;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="parent">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae a iusto laborum aperiam officiis soluta. Ea sed suscipit natus quam ad iure commodi deleniti impedit corporis. Unde quas explicabo sit
+     
+        <div class="child">
+            this is child
+        </div>
+    </div>
+    
+</body>
+</html>

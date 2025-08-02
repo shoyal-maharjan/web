@@ -1,0 +1,22 @@
+/*syntax*/
+/*selector{
+    property:value;
+    we call "css rule" for each property-value par
+    property:value;
+    we seperate/terminate each rule by a";"
+}*/
+/*example*/
+
+
+
+
+
+
+
+
+
+h1{
+    border: 5px dotted red;
+    background-color: aquamarine;
+    border-style: double;
+}

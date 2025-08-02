@@ -1,0 +1,19 @@
+var age=20;
+let name="Shyam";
+const PI=3.14
+
+
+
+
+var age=21;
+
+console.log(age)
+
+
+// Git install // Make Profile in Github // Linkedin Profile
+// download and install node js
+//restart computer after installing node js
+// set environment variable for mode js (Googel/Research Where to set)
+// Back to VS CODE and open Terminal
+// node-v
+// if you see any version of Node js, you are ready to go!
